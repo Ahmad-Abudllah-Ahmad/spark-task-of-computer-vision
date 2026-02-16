@@ -10,13 +10,11 @@ __pycache__/
 /logs/
 
 # Environment
-.env
 .venv/
 venv/
 env/
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -28,3 +26,5 @@ Thumbs.db
 # Jupyter
 .ipynb_checkpoints/
 .vercel
+config.bat
+node_modules
